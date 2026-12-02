@@ -1,1 +1,4 @@
 # advent_of_cyber_2026
+| Day | Topic | Notes |
+|---|---|---|
+| 01 | Windows accounts & Event Viewer | [day01.md](day01/day01.md) |
