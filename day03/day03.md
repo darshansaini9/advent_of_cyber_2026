@@ -46,5 +46,3 @@ If any check fails, do not click. Report the email and confirm through another c
 - A legitimate email can still sound alarming, and a flawless email can still be a fake.
 - Some phishing comes from a genuine address after an account has been compromised, so unexpected requests still need a second check.
 
-## Reflection
-Write this section in your own words. Describe which red flag you found most useful and why, and how you would handle a suspicious email at work.
