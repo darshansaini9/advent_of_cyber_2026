@@ -49,5 +49,3 @@ A stolen password alone does not grant access, which protects against phishing, 
 - A password manager makes unique passwords practical.
 - MFA protects accounts even when a password is leaked or phished.
 
-## Reflection
-Write this section in your own words before publishing. Explain in your own words why reuse is dangerous and how MFA changes the attacker's position.
