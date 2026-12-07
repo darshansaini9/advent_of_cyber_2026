@@ -6,3 +6,4 @@
 | 03 | Phishing analysis | [day03.md](day03/day03.md) |
 | 04 | Linux navigation & investigating a forgotten machine | [day04.md](day04/day04.md) |
 | 05 | OSINT | [day05.md](day05/day05.md) |
+| 06 | Large language models in security | [day06.md](day06/day06.md) |
