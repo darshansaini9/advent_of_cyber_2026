@@ -8,3 +8,4 @@
 | 05 | OSINT | [day05.md](day05/day05.md) |
 | 06 | Large language models in security | [day06.md](day06/day06.md) |
 | 07 | How phishing websites work | [day07.md](day07/day07.md) |
+| 08 | Hidden pages & directory brute-forcing | [day08.md](day08/day08.md) |
